@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Scratch Page | Restoration Operations</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <div id="top-anchor"></div>
+
+    <nav class="scratch-nav">
+        <a href="#process-section">Jump to Process</a>
+        <a href="#tableau-section">Jump to Tableau</a>
+        <a href="./app.html">Open Interactive App</a>
+        <a href="./index.html">Back to Professional Site</a>
+    </nav>
+
+    <div id="main-container">
+        <div class="content-block intro-block">
+            <h1>B2B Restoration Response Strategy</h1>
+            <p>
+                This scratch page explores how restoration teams can build stronger partnerships with facility managers
+                through faster response, clearer communication, and reliable project execution.
+            </p>
+            <img src="images/2025-12-19.webp" alt="Restoration field response" class="hero-image">
+        </div>
+
+        <div id="process-section" class="content-block sales-box">
+            <h2>Partnership Development Process</h2>
+            <ol>
+                <li><strong>Prospecting and Qualification</strong>
+                    <ul>
+                        <li>Identify properties with frequent water-loss exposure.</li>
+                        <li>Map decision-makers and response expectations.</li>
+                    </ul>
+                </li>
+                <li><strong>Discovery Conversations</strong>
+                    <ul>
+                        <li>Understand service gaps in current vendor relationships.</li>
+                        <li>Define communication cadence and escalation paths.</li>
+                    </ul>
+                </li>
+                <li><strong>Launch and Performance Tracking</strong>
+                    <ul>
+                        <li>Deploy response protocol and document SLAs.</li>
+                        <li>Review claim trends and adjust staffing models.</li>
+                    </ul>
+                </li>
+            </ol>
+        </div>
+
+        <div class="content-block media-block">
+            <h2>Industry Learning Video</h2>
+            <div class="video-frame">
+                <iframe
+                    src="https://www.youtube.com/embed/rp2CuNyk6So?si=2BexAfcTtJZ8W7qw"
+                    title="YouTube video player"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    referrerpolicy="strict-origin-when-cross-origin"
+                    allowfullscreen>
+                </iframe>
+            </div>
+        </div>
+
+        <div id="tableau-section" class="content-block tableau-wrap">
+            <h2>Live Tableau: Property Insurance Claims Analysis</h2>
+            <div class='tableauPlaceholder' id='viz1713130000000' style='position: relative'>
+                <noscript><a href='https://public.tableau.com/views/Tableau-ClaimsDashboard/ClaimsDashboard?:showVizHome=no'><img alt='Claims Dashboard' src='https://public.tableau.com/static/images/Ta/Tableau-ClaimsDashboard/ClaimsDashboard/1.png' style='border: none' /></a></noscript>
+                <object class='tableauViz' style='display:none;'>
+                    <param name='host_url' value='https%3A%2F%2Fpublic.tableau.com%2F' />
+                    <param name='embed_code_version' value='3' />
+                    <param name='site_root' value='' />
+                    <param name='name' value='Tableau-ClaimsDashboard/ClaimsDashboard' />
+                    <param name='tabs' value='no' />
+                    <param name='toolbar' value='yes' />
+                    <param name='static_image' value='https://public.tableau.com/static/images/Ta/Tableau-ClaimsDashboard/ClaimsDashboard/1.png' />
+                    <param name='animate_transition' value='yes' />
+                    <param name='display_static_image' value='yes' />
+                    <param name='display_spinner' value='yes' />
+                    <param name='display_overlay' value='yes' />
+                    <param name='display_count' value='yes' />
+                    <param name='language' value='en-US' />
+                    <param name='filter' value='publish=yes' />
+                </object>
+            </div>
+            <script>
+                const divElement = document.getElementById('viz1713130000000');
+                const vizElement = divElement.getElementsByTagName('object')[0];
+                vizElement.style.width = '100%';
+                vizElement.style.height = (divElement.offsetWidth * 0.75) + 'px';
+                const scriptElement = document.createElement('script');
+                scriptElement.src = 'https://public.tableau.com/javascripts/api/viz_v1.js';
+                divElement.parentNode.insertBefore(scriptElement, divElement);
+            </script>
+        </div>
+
+        <div class="content-block app-link-block">
+            <h2>Small Web App</h2>
+            <p>The interactive app is on its own single page, as required.</p>
+            <a class="primary-button" href="./app.html">Launch the Response Cost Simulator</a>
+            <p><a href="#top-anchor">Back to top</a></p>
+        </div>
+    </div>
+
+</body>
+</html>
